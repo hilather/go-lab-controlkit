@@ -5,9 +5,15 @@ commit log.
 
 ## Unreleased
 
+Nothing yet.
+
+## v0.1.2
+
+Released 2026-12-07. Notes: [docs/releases/v0.1.2.md](docs/releases/v0.1.2.md).
+
 ### Changed
 
-- Go toolchain 1.26.10 → 1.26.11 (CI `GO_VERSION` in `.github/workflows/ci.yml` and `.github/workflows/release.yml`, the README CI pin, and the `scripts/fuzz-smoke.sh` comment); go1.26.11 includes security fixes to cgo, the go command, the compiler, the linker and net/http.
+- Go toolchain 1.26.10 → 1.26.11 (CI `GO_VERSION` in `.github/workflows/ci.yml` and `.github/workflows/release.yml`, the README CI pin, and the `scripts/fuzz-smoke.sh` comment); go1.26.11 includes security fixes to cgo, the go command, the compiler, the linker and net/http. `go.mod` stays `go 1.26` with no toolchain line.
 
 ## v0.1.1
 
